@@ -3,8 +3,8 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Get your free mockup — CN Business</title>
-<meta name="description" content="Tell us about your business and we'll design a free, modern mockup of your new website, Instagram or logo.">
+<title>Get your free homepage preview — CN Business</title>
+<meta name="description" content="Tell us about your business and we'll design a free preview of your new homepage — built to bring you more calls and bookings.">
 <style>
 @font-face{font-family:IS;src:url(../instrument-serif-latin-400-normal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:IS;font-style:italic;src:url(../instrument-serif-latin-400-italic.woff2) format('woff2');font-display:swap}
@@ -62,40 +62,40 @@ footer{padding:22px max(5vw,20px);font-size:13px;color:var(--mute);border-top:1p
 <main><div class="grid" id="wrap">
   <section>
     <p class="kick">Free, no commitment</p>
-    <h1>See your business with a <em>new look</em> — before you decide anything.</h1>
-    <p class="lede">Tell us a little about your business and what you'd like to improve. We'll design a modern mockup for you — a new homepage, a refreshed Instagram look or a stronger logo — and send it your way.</p>
+    <h1>See your <em>new homepage</em> — before you decide anything.</h1>
+    <p class="lede">Plumber, cleaner, auto shop, restaurant, salon — any local business. Tell us who you are and we'll design a preview of your new homepage, built to turn Google searches into calls and bookings. Free, no strings.</p>
     <ol class="steps">
       <li><div><b>Tell us about you</b><span>30 seconds, right here.</span></div></li>
-      <li><div><b>We design your mockup</b><span>Based on your real business, not a template.</span></div></li>
+      <li><div><b>We design your preview</b><span>Based on your real business, not a template.</span></div></li>
       <li><div><b>You take a look</b><span>Sent in 1–2 business days. Love it? Let's talk. If not, no hard feelings.</span></div></li>
     </ol>
   </section>
   <div>
     <form id="f" novalidate>
       <div class="f"><label for="name">Your name</label><input id="name" autocomplete="name" required placeholder="Jane Smith"></div>
-      <div class="f"><label for="biz">Business name</label><input id="biz" autocomplete="organization" required placeholder="Jane's Hair Studio"></div>
-      <div class="f"><label for="ig">Instagram</label><input id="ig" required placeholder="@yourbusiness" autocapitalize="off" spellcheck="false"></div>
+      <div class="f"><label for="biz">Business name</label><input id="biz" autocomplete="organization" required placeholder="Smith Plumbing"></div>
+      <div class="f"><label for="ig">Instagram or Google listing <small>(optional)</small></label><input id="ig" placeholder="@yourbusiness or a link" autocapitalize="off" spellcheck="false"></div>
       <div class="f"><label for="email">Email</label><input id="email" type="email" autocomplete="email" required placeholder="you@example.com"></div>
       <div class="f"><label for="phone">Phone <small>(optional)</small></label><input id="phone" type="tel" autocomplete="tel" placeholder="(555) 123-4567"></div>
-      <fieldset><legend>What would you like to improve?</legend>
+      <fieldset><legend>What matters most to you?</legend>
         <div class="chips">
-          <label><input type="checkbox" name="need" value="website">Website</label>
-          <label><input type="checkbox" name="need" value="instagram">Instagram</label>
-          <label><input type="checkbox" name="need" value="logo">Logo</label>
-          <label><input type="checkbox" name="need" value="not sure">Not sure yet</label>
+          <label><input type="checkbox" name="need" value="more calls">More calls</label>
+          <label><input type="checkbox" name="need" value="more bookings">More bookings</label>
+          <label><input type="checkbox" name="need" value="show up on google">Show up on Google</label>
+          <label><input type="checkbox" name="need" value="modern look">A modern look</label>
         </div>
       </fieldset>
-      <button id="go" type="submit">Get my free mockup</button>
+      <button id="go" type="submit">Get my free preview</button>
       <p class="err" id="err"></p>
-      <p class="note">We'll only use your info to send your mockup and talk about it. No spam, ever.</p>
+      <p class="note">We'll only use your info to send your preview and talk about it. No spam, ever.</p>
     </form>
     <div class="done" aria-live="polite">
-      <h2>Thank you — your mockup is <em>on the way</em>.</h2>
-      <p>We'll send it in 1–2 business days. Questions in the meantime: contato@cnbusiness.com.br or a DM on Instagram @cnbusiness.studio.</p>
+      <h2>Thank you — your preview is <em>on the way</em>.</h2>
+      <p>We'll send it in 1–2 business days. Questions in the meantime: <a href="mailto:bruno@cnbusiness.com.br">bruno@cnbusiness.com.br</a>.</p>
     </div>
   </div>
 </div></main>
-<footer>CN Business — premium websites for local businesses · <a href="https://cnbusiness.com.br/">cnbusiness.com.br</a></footer>
+<footer>CN Business — premium websites for local businesses · <a href="https://cnbusiness.com.br/">cnbusiness.com.br</a> · <a href="mailto:bruno@cnbusiness.com.br">bruno@cnbusiness.com.br</a></footer>
 <script>
 {
   const FORM = "https://docs.google.com/forms/d/e/1FAIpQLSdZiK9CAU7Dh1t3-4dRr_enIpDoTC9w0iYGZ4svOQ6EkngS7w/formResponse";
@@ -107,22 +107,22 @@ footer{padding:22px max(5vw,20px);font-size:13px;color:var(--mute);border-top:1p
     ev.preventDefault();
     err.style.display = "none";
     const name = val("name"), biz = val("biz"), email = val("email"), phone = val("phone");
-    let ig = val("ig"); if (ig && !ig.startsWith("@") && !ig.includes("instagram.com")) ig = "@" + ig;
+    let ig = val("ig"); if (ig && !ig.startsWith("@") && !/[./]/.test(ig)) ig = "@" + ig;
     const need = [...f.querySelectorAll('input[name=need]:checked')].map(i => i.value).join(", ") || "not said";
-    if (!name || !biz || !ig || !/^\S+@\S+\.\S+$/.test(email)) {
-      err.textContent = "Please fill in your name, business, Instagram and a valid email.";
+    if (!name || !biz || !/^\S+@\S+\.\S+$/.test(email)) {
+      err.textContent = "Please fill in your name, business and a valid email.";
       err.style.display = "block"; return;
     }
     go.disabled = true; go.textContent = "Sending…";
     const body = new URLSearchParams();
-    body.set(FIELD, ["preview", name, biz, ig, email, phone || "-", need, "src:" + src].join(" | "));
+    body.set(FIELD, ["preview", name, biz, ig || "-", email, phone || "-", need, "src:" + src].join(" | "));
     try {
       await fetch(FORM, { method: "POST", mode: "no-cors", body });
       document.getElementById("wrap").classList.add("ok");
       document.querySelector(".grid>div").classList.add("ok");
     } catch (e) {
-      go.disabled = false; go.textContent = "Get my free mockup";
-      err.textContent = "Something went wrong. Please try again, or DM us on Instagram @cnbusiness.studio.";
+      go.disabled = false; go.textContent = "Get my free preview";
+      err.textContent = "Something went wrong. Please try again, or email bruno@cnbusiness.com.br.";
       err.style.display = "block";
     }
   });
