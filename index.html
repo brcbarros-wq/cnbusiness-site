@@ -7,7 +7,10 @@
 <meta name="description" content="Premium websites for any local business — plumbers, cleaners, auto shops, restaurants, salons and more. Built to turn Google searches into calls and bookings. See your new homepage free before you pay anything.">
 <link rel="preload" href="inter-tight-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="instrument-serif-latin-400-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="/assets/ba.css">
 <style>
+.new .art{background-image:image-set(url(/img/concept-pool-1400.webp) 1x);background-color:#0b2a33}
+@media(max-width:700px){.new .art{background-image:url(/img/concept-pool-800.webp)}}
 @font-face{font-family:IS;src:url(instrument-serif-latin-400-normal.woff2) format('woff2');font-display:swap}
 @font-face{font-family:IS;font-style:italic;src:url(instrument-serif-latin-400-italic.woff2) format('woff2');font-display:swap}
 @font-face{font-family:IT;font-weight:100 900;src:url(inter-tight-latin-wght-normal.woff2) format('woff2');font-display:swap}
@@ -109,7 +112,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <nav><div class="wrap">
   <a href="#" class="logo"><b>CN</b>BUSINESS</a>
-  <div class="links"><a href="#work">Work</a><a href="#how">How it works</a><a href="#who">Who it's for</a></div>
+  <div class="links"><a href="#difference">The difference</a><a href="#work">Work</a><a href="#how">How it works</a><a href="#who">Who it's for</a></div>
   <a class="btn" href="preview/?src=site">Free preview</a>
 </div></nav>
 
@@ -129,6 +132,33 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <div><b>95+</b><span>Google speed score</span></div>
   </div>
 </div></header>
+
+<section id="difference" style="padding-top:110px"><div class="wrap">
+  <div class="head"><div><div class="kicker">See the difference</div><h2 class="serif">Same business. <em>A different first impression.</em></h2></div><p>Drag the handle. This is what changes when a local business trades a dated site for one built to get calls. See it for <a href="/pool-service/" style="color:var(--paper);border-bottom:1px solid var(--amber)">pool service</a> or <a href="/cleaning/" style="color:var(--paper);border-bottom:1px solid var(--amber)">cleaning</a>.</p></div>
+  <div class="ba-top"><span>&larr; After: our design</span><span>Before: a typical site &rarr;</span></div>
+  <div class="ba" aria-label="Before and after website comparison">
+    <div class="bar"><i></i><i></i><i></i><span>clearlinepoolcare.com</span></div>
+    <div class="pane before"><div class="old">
+      <div class="top">CLEARLINE POOL SERVICE<small>Home | Services | Contact</small></div>
+      <div class="menu">Home Services About Gallery Contact&nbsp;Us</div>
+      <div class="bd">
+        <div class="side"><b>MENU</b>Pool Cleaning<br>Repairs<br>Chemicals<br>Contact Us<br><br>Call: (555) 010-0199</div>
+        <div><h3>Welcome to our website!!</h3><div class="ph">[ IMAGE ]</div><p>We are a family owned pool company. We do pool cleaning and pool repairs and much more. Please call us for more information about our services. We look forward to hearing from you!!</p></div>
+      </div>
+      <div class="ft">Copyright 2014 &middot; All Rights Reserved &middot; Best viewed in Internet Explorer</div>
+    </div></div>
+    <div class="pane after"><div class="new pool">
+      <div class="art"></div>
+      <div class="nv"><span>Clearline Pool Care</span><span class="cl">Call now</span></div>
+      <div class="hx"><div class="k">Weekly pool care · Tampa Bay</div><h3>Your pool, <em>swim-ready</em> every week.</h3><p>Cleaning, chemistry and repairs by one local crew. Text a photo, get a quote today.</p><div class="bt"><span>Call now</span><span>Get a free quote</span></div></div>
+      <div class="chips"><span>Weekly cleaning</span><span>Green-to-clean</span><span>Equipment repair</span><span>Same-week start</span></div>
+    </div></div>
+    <div class="handle"><b><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M9 6l-6 6 6 6M15 6l6 6-6 6"/></svg></b></div>
+    <span class="lbl l">After</span><span class="lbl r">Before</span>
+    <input type="range" min="0" max="100" value="55" aria-label="Drag to compare before and after">
+  </div>
+  <div class="cap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;color:var(--mute);font-size:14px"><span>Same information &mdash; only the website changes.</span><span>Concept: Clearline Pool Care is a fictional business we designed to show the idea; photo created with AI.</span></div>
+</div></section>
 
 <section id="work"><div class="wrap">
   <div class="head">
@@ -183,8 +213,11 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <footer><div class="wrap">
   <a href="#" class="logo"><b>CN</b>BUSINESS</a>
-  <span>Premium websites for local businesses · <a href="mailto:bruno@cnbusiness.com.br">bruno@cnbusiness.com.br</a> · <a href="https://instagram.com/cnbusiness.studio">@cnbusiness.studio</a></span>
+  <span>Premium websites for local businesses · <a href="/pool-service/">Pool service</a> · <a href="/cleaning/">Cleaning</a> · <a href="mailto:bruno@cnbusiness.com.br">bruno@cnbusiness.com.br</a> · <a href="https://instagram.com/cnbusiness.studio">@cnbusiness.studio</a></span>
 </div></footer>
 
+<script src="/assets/ba.js" defer></script>
+<script src="/assets/motion.js" defer></script>
+<script src="/assets/v.js" defer></script>
 </body>
 </html>
