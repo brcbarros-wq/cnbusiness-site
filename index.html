@@ -106,13 +106,29 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   .who{gap:40px}
   .card .meta{flex-direction:column;gap:6px}
 }
+
+.ind{display:grid;grid-template-columns:repeat(3,1fr);gap:24px}
+.ind a{position:relative;display:block;border-radius:6px;overflow:hidden;aspect-ratio:4/3;background:var(--ink2);border:1px solid var(--line)}
+.ind a .ph{position:absolute;inset:0;background-size:cover;background-position:center;transition:transform .7s cubic-bezier(.2,.7,.2,1)}
+.ind a:hover .ph{transform:scale(1.05)}
+.ind a::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(18,16,14,0) 35%,rgba(18,16,14,.9) 100%)}
+.ind .tx{position:absolute;left:24px;right:24px;bottom:22px;z-index:2}
+.ind .tx small{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--amber);font-weight:650}
+.ind .tx b{display:block;font-family:IS;font-weight:400;font-size:34px;line-height:1.05;margin-top:6px}
+.ind .tx span{font-size:15px;color:var(--mute)}
+.ind a.more{display:flex;flex-direction:column;justify-content:flex-end;padding:24px;background:radial-gradient(ellipse at 80% 0%,rgba(200,137,74,.22),transparent 60%),var(--ink2)}
+.ind a.more::after{display:none}
+.ind a.more b{font-family:IS;font-weight:400;font-size:38px;line-height:1.05}
+.ind a.more em{display:block}
+.ind a.more span{color:var(--mute);font-size:15px;margin-top:10px}
+@media(max-width:860px){.ind{grid-template-columns:1fr}}
 </style>
 </head>
 <body>
 
 <nav><div class="wrap">
   <a href="#" class="logo"><b>CN</b>BUSINESS</a>
-  <div class="links"><a href="#difference">The difference</a><a href="#work">Work</a><a href="#how">How it works</a><a href="#who">Who it's for</a></div>
+  <div class="links"><a href="#difference">The difference</a><a href="#industries">Industries</a><a href="#work">Work</a><a href="#how">How it works</a><a href="#who">Who it's for</a></div>
   <a class="btn" href="preview/?src=site">Free preview</a>
 </div></nav>
 
@@ -158,6 +174,15 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
     <input type="range" min="0" max="100" value="55" aria-label="Drag to compare before and after">
   </div>
   <div class="cap" style="display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap;margin-top:18px;color:var(--mute);font-size:14px"><span>Same information &mdash; only the website changes.</span><span>Concept: Clearline Pool Care is a fictional business we designed to show the idea; photo created with AI.</span></div>
+</div></section>
+
+<section id="industries" style="padding-top:0"><div class="wrap">
+  <div class="head"><div><div class="kicker">Pick your industry</div><h2 class="serif">See what a site for <em>your business</em> looks like.</h2></div><p>Pages built around how your customers search and call.</p></div>
+  <div class="ind">
+    <a href="/pool-service/?src=home"><div class="ph" style="background-image:url(/img/concept-pool-800.webp)"></div><div class="tx"><small>Pool service</small><b>More pool owners calling you</b><span>See the page &rarr;</span></div></a>
+    <a href="/cleaning/?src=home"><div class="ph" style="background-image:url(/img/concept-clean-800.webp)"></div><div class="tx"><small>Cleaning</small><b>Turn searches into booked cleanings</b><span>See the page &rarr;</span></div></a>
+    <a class="more" href="/preview/?src=home-industries"><small class="kicker" style="color:var(--amber)">Any other local service</small><b>Plumber, landscaper, handyman, <em>auto shop?</em></b><span>Get a free homepage preview for your business &rarr;</span></a>
+  </div>
 </div></section>
 
 <section id="work"><div class="wrap">
