@@ -55,7 +55,24 @@ footer b{color:#fff}
 .note{margin-top:10px;font-size:13px;color:#8796a0;max-width:60em}
 .pv{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:14px;background:#12100E;color:#F2EEE8;padding:10px 10px 10px 18px;border-radius:999px;box-shadow:0 14px 40px rgba(0,0,0,.35);font-size:14px;width:max-content;max-width:calc(100vw - 24px)}
 .pv b{color:#C8894A;font-weight:600}
-.pv a{background:#C8894A;color:#12100E;text-decoration:none;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.pvb{all:unset;cursor:pointer;background:#C8894A;color:#12100E;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.pvb:focus-visible,.lmgo:focus-visible{outline:3px solid #F2EEE8;outline-offset:2px}
+.lm{position:fixed;inset:0;z-index:40;background:rgba(10,9,8,.6);backdrop-filter:blur(4px);display:grid;place-items:center;padding:16px}
+.lm[hidden]{display:none}
+.lmc{position:relative;width:min(440px,100%);background:#12100E;color:#F2EEE8;border-radius:20px;padding:28px 24px 24px;box-shadow:0 30px 80px rgba(0,0,0,.5);font-family:Inter,system-ui,sans-serif}
+.lmc h3{font-family:Inter,system-ui,sans-serif;font-size:24px;line-height:1.15;margin:0 0 8px;letter-spacing:-.01em}
+.lmk{font-size:12px;letter-spacing:.08em;text-transform:uppercase;color:#C8894A;margin:0 0 10px}
+.lms{color:#bdb5ab;font-size:15px;margin:0 0 18px}
+.lmc label{display:block;font-size:13px;color:#bdb5ab;margin-bottom:12px}
+.lmc input{display:block;width:100%;margin-top:6px;padding:12px 14px;border-radius:12px;border:1px solid #3a3530;background:#1c1916;color:#F2EEE8;font:16px Inter,system-ui,sans-serif}
+.lmc input:focus{outline:none;border-color:#C8894A}
+.lmgo{display:block;width:100%;margin-top:6px;padding:14px;border:0;border-radius:12px;background:#C8894A;color:#12100E;font:600 16px Inter,system-ui,sans-serif;cursor:pointer}
+.lmgo[disabled]{opacity:.6;cursor:wait}
+.lmx{position:absolute;top:10px;right:12px;background:none;border:0;color:#9C948A;font-size:28px;line-height:1;cursor:pointer}
+.lme{color:#ff9b85;font-size:13px;margin:10px 0 0}
+.lok{text-align:center;padding:8px 0}
+.lok p{color:#bdb5ab;margin:0 0 18px}
+.lokc{width:56px;height:56px;border-radius:50%;background:#C8894A;color:#12100E;display:grid;place-items:center;font-size:28px;margin:0 auto 14px}
 @media(max-width:640px){.top .call span{display:none}.pv{font-size:12.5px;gap:10px;padding-left:14px}.pv .x{display:none}}
 @media(prefers-reduced-motion:no-preference){
 .hero h1 span{animation:up .8s cubic-bezier(.2,.8,.2,1) calc(var(--i)*.07s + .1s) both}
@@ -77,10 +94,42 @@ footer b{color:#fff}
 <div class="cta"><a class="btn p" href="tel:+13866829900">Call now</a><a class="btn s" href="sms:+13866829900">Send a text</a></div></div></section>
 <footer><div class="wrap"><b>Clear Blue Pools</b> · Daytona Beach, FL · (386) 682-9900
 <p class="note">Homepage preview designed by CN Business for Clear Blue Pools. This is a concept, not the official website: details come from the public Google listing and should be confirmed by the owner. The pool photo was created with AI and would be replaced with your real photos.</p></div></footer>
-<div class="pv"><span><b>Preview</b> made for Clear Blue Pools<span class="x"> by CN Business</span></span><a href="mailto:bruno@cnbusiness.com.br?subject=Homepage%20for%20Clear%20Blue%20Pools">Make it yours · $197</a></div>
+<div class="pv"><span><b>Preview</b> made for Clear Blue Pools<span class="x"> by CN Business</span></span><button type="button" class="pvb" data-open>Make it yours · $197</button></div>
+<div class="lm" id="lm" hidden role="dialog" aria-modal="true" aria-labelledby="lmt"><div class="lmc">
+<button type="button" class="lmx" data-close aria-label="Close">&times;</button>
+<form id="lf" novalidate>
+<p class="lmk">CN Business · homepage for Clear Blue Pools</p>
+<h3 id="lmt">Want this homepage for Clear Blue Pools?</h3>
+<p class="lms">Flat $197. We put it on your domain and swap in your real photos. Leave your details and we'll reach out.</p>
+<label>Your name<input name="name" autocomplete="name" required></label>
+<label>Email<input name="email" type="email" autocomplete="email" required></label>
+<label>WhatsApp or cell phone<input name="phone" type="tel" autocomplete="tel" required></label>
+<button type="submit" class="lmgo">Yes, I want it</button>
+<p class="lme" hidden>Please fill in your name, a valid email and your phone.</p>
+</form>
+<div class="lok" hidden><div class="lokc">&#10003;</div><h3>Thanks! We got it.</h3><p>Someone from our team will reach out soon by WhatsApp or email.</p><button type="button" class="lmgo" data-close>Close</button></div>
+</div></div>
 <script>
 (function(){var io='IntersectionObserver' in window&&new IntersectionObserver(function(es){es.forEach(function(x){if(x.isIntersecting){x.target.classList.add('in');io.unobserve(x.target)}})},{rootMargin:'0px 0px -10% 0px'});
 document.querySelectorAll('.rv,.svc li,.why li').forEach(function(el,i){el.classList.add('rv');el.style.transitionDelay=(i%3)*90+'ms';io?io.observe(el):el.classList.add('in')});})();
+</script>
+<script>
+(function(){var m=document.getElementById('lm'),f=document.getElementById('lf'),ok=m.querySelector('.lok'),er=f.querySelector('.lme'),last=null;
+function open(){last=document.activeElement;m.hidden=false;setTimeout(function(){f.name.focus()},30)}
+function close(){m.hidden=true;if(last)last.focus()}
+document.querySelectorAll('[data-open]').forEach(function(b){b.addEventListener('click',open)});
+m.querySelectorAll('[data-close]').forEach(function(b){b.addEventListener('click',close)});
+m.addEventListener('click',function(ev){if(ev.target===m)close()});
+document.addEventListener('keydown',function(ev){if(ev.key==='Escape'&&!m.hidden)close()});
+f.addEventListener('submit',function(ev){ev.preventDefault();
+var n=f.name.value.trim(),em=f.email.value.trim(),ph=f.phone.value.trim();
+if(!n||!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(em)||ph.replace(/\D/g,'').length<7){er.hidden=false;return}
+er.hidden=true;var go=f.querySelector('.lmgo');go.disabled=true;go.textContent='Sending...';
+var src=((new URLSearchParams(location.search)).get('src')||'direct').replace(/[^a-z0-9-]/gi,'').slice(0,30)||'direct';
+var body=new URLSearchParams();body.set('entry.1853538946',['lead','clear-blue-pools',n,em,ph,'src:'+src].join(' | '));
+var done=function(){f.hidden=true;ok.hidden=false;ok.querySelector('.lmgo').focus()};
+fetch('https://docs.google.com/forms/d/e/1FAIpQLSdZiK9CAU7Dh1t3-4dRr_enIpDoTC9w0iYGZ4svOQ6EkngS7w/formResponse',{method:'POST',mode:'no-cors',body:body}).then(done,done);
+});})();
 </script>
 <script src="/assets/v.js" defer></script>
 </body></html>
