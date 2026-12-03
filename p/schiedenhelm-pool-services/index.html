@@ -55,7 +55,8 @@ footer b{color:#fff}
 .note{margin-top:10px;font-size:13px;color:#8796a0;max-width:60em}
 .pv{position:fixed;left:50%;bottom:16px;transform:translateX(-50%);z-index:20;display:flex;align-items:center;gap:14px;background:#12100E;color:#F2EEE8;padding:10px 10px 10px 18px;border-radius:999px;box-shadow:0 14px 40px rgba(0,0,0,.35);font-size:14px;width:max-content;max-width:calc(100vw - 24px)}
 .pv b{color:#C8894A;font-weight:600}
-.pvb{all:unset;cursor:pointer;background:#C8894A;color:#12100E;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap}
+.pv>span{min-width:0;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.pvb{all:unset;flex:none;cursor:pointer;background:#C8894A;color:#12100E;font-weight:600;padding:8px 14px;border-radius:999px;white-space:nowrap}
 .pvb:focus-visible,.lmgo:focus-visible{outline:3px solid #F2EEE8;outline-offset:2px}
 .lm{position:fixed;inset:0;z-index:40;background:rgba(10,9,8,.6);backdrop-filter:blur(4px);display:grid;place-items:center;padding:16px}
 .lm[hidden]{display:none}
@@ -73,7 +74,11 @@ footer b{color:#fff}
 .lok{text-align:center;padding:8px 0}
 .lok p{color:#bdb5ab;margin:0 0 18px}
 .lokc{width:56px;height:56px;border-radius:50%;background:#C8894A;color:#12100E;display:grid;place-items:center;font-size:28px;margin:0 auto 14px}
-@media(max-width:640px){.top .call span{display:none}.pv{font-size:12.5px;gap:10px;padding-left:14px}.pv .x{display:none}}
+@media(max-width:640px){.top .call span{display:none}
+.pv{left:10px;right:10px;bottom:10px;transform:none;width:auto;max-width:none;flex-direction:column;align-items:stretch;gap:8px;padding:10px 10px 10px;border-radius:18px;font-size:13px;text-align:center}
+.pv>span{white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.pv .x{display:none}
+.pvb{display:block;text-align:center;padding:11px 14px;border-radius:12px;font-size:15px}
+footer{padding-bottom:140px}}
 @media(prefers-reduced-motion:no-preference){
 .hero h1 span{animation:up .8s cubic-bezier(.2,.8,.2,1) calc(var(--i)*.07s + .1s) both}
 .kick,.lede,.cta,.areas{animation:up .8s cubic-bezier(.2,.8,.2,1) .6s both}
