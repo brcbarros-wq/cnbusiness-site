@@ -51,6 +51,13 @@ nav .btn{padding:11px 18px;font-size:14px}
 .proof div:last-child{border-right:0}
 .proof b{display:block;font-family:IS;font-weight:400;font-size:40px;line-height:1}
 .proof span{font-size:14px;color:var(--mute)}
+/* pain */
+.pain{display:grid;grid-template-columns:repeat(3,1fr);gap:1px;background:var(--line);border:1px solid var(--line)}
+.pain div{background:var(--ink);padding:38px 34px}
+.pain b{display:block;font-family:IS;font-weight:400;font-size:30px;line-height:1.12;margin-bottom:14px}
+.pain p{color:var(--mute);font-size:16px}
+.fix{margin-top:44px;font-family:IS;font-size:clamp(32px,4vw,52px);line-height:1.05}
+@media(max-width:860px){.pain{grid-template-columns:1fr}}
 /* sections */
 section{padding:120px 0}
 .head{display:flex;justify-content:space-between;align-items:end;gap:40px;margin-bottom:56px;flex-wrap:wrap}
@@ -135,9 +142,9 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 </div></nav>
 
 <header class="hero"><div class="wrap">
-  <div class="kicker">Websites for local service businesses</div>
-  <h1 class="serif">See it first.<br><em>Pay after.</em></h1>
-  <p>Websites for <strong style="color:var(--paper);font-weight:600">any local service business</strong> — plumbers, cleaners, pool and lawn care, contractors, auto shops, salons, restaurants and everyone in between. Built to turn Google searches into calls and bookings. We design your new homepage before you spend a dollar.</p>
+  <div class="kicker">For local service businesses</div>
+  <h1 class="serif">They found you.<br><em>Then they called someone else.</em></h1>
+  <p>Before anyone calls, they check your website. No site, or an old one, and they move on to the next company in seconds, no matter how good your work is. We build the site your work deserves. <strong style="color:var(--paper);font-weight:600">You see your new homepage first, free — and only pay if you love it.</strong></p>
   <div class="ctas">
     <a class="btn" href="preview/?src=site">Get your free preview →</a>
     <a class="btn ghost" href="#work">See our work</a>
@@ -152,7 +159,17 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
   </div>
 </div></header>
 
-<section id="difference" style="padding-top:110px"><div class="wrap">
+<section id="pain" style="padding-top:110px;padding-bottom:0"><div class="wrap">
+  <div class="head"><div><div class="kicker">Sound familiar?</div><h2 class="serif">Great work. <em>Invisible online.</em></h2></div><p>Most of the local businesses we talk to have the same three problems. None of them is about the quality of your work.</p></div>
+  <div class="pain">
+    <div><b>&ldquo;They went with a company that just <em>looked</em> bigger.&rdquo;</b><p>You do great work. But a customer comparing two companies on their phone picks the one that looks established.</p></div>
+    <div><b>&ldquo;Do you have a website?&rdquo; <em>&ldquo;Just Facebook.&rdquo;</em></b><p>Every time you send a Facebook link or a phone number, you lose a bit of trust and some of the price you could charge.</p></div>
+    <div><b>Always competing <em>on price.</em></b><p>When nothing shows the quality of your work, the only thing left to compare is the price. Good work deserves better.</p></div>
+  </div>
+  <p class="fix">Here's the fix: a website that works <em>as hard as you do.</em></p>
+</div></section>
+
+<section id="difference" style="padding-top:90px"><div class="wrap">
   <div class="head"><div><div class="kicker">See the difference</div><h2 class="serif">Same business. <em>A different first impression.</em></h2></div><p>Drag the handle. This is what changes when any local business trades a dated site for one built to get calls. Example here: a pool company. See it for <a href="/pool-service/" style="color:var(--paper);border-bottom:1px solid var(--amber)">pool service</a> or <a href="/cleaning/" style="color:var(--paper);border-bottom:1px solid var(--amber)">cleaning</a>.</p></div>
   <div class="ba-top"><span>&larr; After: our design</span><span>Before: a typical site &rarr;</span></div>
   <div class="ba" aria-label="Before and after website comparison">
@@ -234,8 +251,8 @@ footer .wrap{display:flex;justify-content:space-between;gap:20px;flex-wrap:wrap}
 
 <section class="cta"><div class="wrap">
   <div class="kicker">Free, no commitment</div>
-  <h2 class="serif">Want to see <em>yours?</em></h2>
-  <p>Fill in our 30-second form, reply to our email or write to <a href="mailto:bruno@cnbusiness.com.br" style="color:var(--paper);border-bottom:1px solid var(--amber)">bruno@cnbusiness.com.br</a>. We'll design your new homepage and show it to you before you decide anything.</p>
+  <h2 class="serif">Your next customer is <em>searching right now.</em></h2>
+  <p>Let's make sure they find you, and call. Send us your business name through our 30-second form, Instagram or <a href="mailto:bruno@cnbusiness.com.br" style="color:var(--paper);border-bottom:1px solid var(--amber)">bruno@cnbusiness.com.br</a>. We'll design your new homepage and show it to you before you decide anything.</p>
   <div style="display:flex;gap:14px;justify-content:center;flex-wrap:wrap"><a class="btn" href="preview/?src=site">Get your free preview →</a><a class="btn ghost" href="https://instagram.com/cnbusiness.studio" target="_blank" rel="noopener"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5"/><circle cx="12" cy="12" r="4"/><circle cx="17.5" cy="6.5" r="1" fill="currentColor"/></svg> @cnbusiness.studio</a></div>
 </div></section>
 
